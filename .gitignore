@@ -3,3 +3,8 @@ __pycache__/
 .ipynb_checkpoints/
 venv/
 env/
+data/
+*.db
+dbt_project/target/
+dbt_project/dbt_internal_packages/
+dbt_project/logs/
